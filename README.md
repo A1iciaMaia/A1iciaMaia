@@ -55,19 +55,12 @@ Sempre explorando novas aventuras no mundo da tecnologia. Adoro aprender coisas 
   <h3>* GitHub Stats *</h3>
   <br>
 
-  <img
-    src="./profile/stats.svg"
-    alt="GitHub Stats"
-  />
+  <img src="./profile/stats.svg" alt="GitHub Stats">
 
   <br>
 
-  <img
-    src="./profile/top-langs.svg"
-    alt="Most Used Languages"
-  />
+  <img src="./profile/top-langs.svg" alt="Most Used Languages">
 </div>
-
 
 
 #
