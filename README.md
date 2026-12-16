@@ -21,7 +21,7 @@ Sempre explorando novas aventuras no mundo da tecnologia. Adoro aprender coisas 
   
 #
 
-<img align="right" alt="" height="190px" src="./src/study.gif">
+<img align="right" alt="" height="190px" src="./src/Study.gif">
 
 <h3 align="left">Connect with me!</h3>
 
