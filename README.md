@@ -8,7 +8,7 @@
 
 #
 
-<p align="center">Estudante de Engenharia de Software na Universidade de Brasília (UnB). Atualmente desenvolvo projetos pessoais em Java e C++ paralelamente.
+<p align="center">Estudante de Engenharia de Software na Universidade de Brasília (UnB). Atualmente desenvolvo projetos pessoais em ... .
 Sempre explorando novas aventuras no mundo da tecnologia. Adoro aprender coisas novas e transformar ideias em projetos criativos, cada aprendizado é um novo poder desbloqueado!
   
 #
