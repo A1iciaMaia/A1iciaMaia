@@ -4,7 +4,15 @@
   </a>
 </div>
 
-<img align="center" alt="" src="./src/header-gif.gif">
+
+<div align="center">
+  <img
+    src="./src/header-gif.gif"
+    width="100%"
+    alt="Software Developer Header"
+  />
+</div>
+
 
 #
 
