@@ -27,6 +27,7 @@ Sempre explorando novas aventuras no mundo da tecnologia. Adoro aprender coisas 
     <td>
       <img
         alt="Study"
+        width="50%"
         height="190"
         src="./src/Study.gif"
       />
