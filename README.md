@@ -22,12 +22,12 @@ Sempre explorando novas aventuras no mundo da tecnologia. Adoro aprender coisas 
 #
 
 
-<table align="right" cellpadding="20">
+<table align="right" cellpadding="50">
   <tr>
     <td>
       <img
         alt="Study"
-        width="50%"
+        width="100%"
         height="190"
         src="./src/Study.gif"
       />
