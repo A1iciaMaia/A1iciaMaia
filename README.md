@@ -22,7 +22,7 @@ Sempre explorando novas aventuras no mundo da tecnologia. Adoro aprender coisas 
 #
 
 
-<table align="right" cellpadding="15">
+<table align="right" cellpadding="20">
   <tr>
     <td>
       <img
